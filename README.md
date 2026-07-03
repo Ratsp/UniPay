@@ -336,42 +336,7 @@ git push heroku main
 - **🌐 Browser Support:** Chrome, Firefox, Safari, Edge
 - **📊 Uptime:** 99.9% availability guaranteed
 
----
 
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
-### Development Workflow
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open Pull Request
-
----
-
-## 🏆 Awards & Recognition
-
-- 🏅 **Runners Up** -  Citi Campus Innovation Challenge (CCIC) Hackathon 5.0, 2025
-
----
-
-## 👥 Team
-
-<div align="center">
-
-| Role | Name | LinkedIn |
-|------|------|----------|
-| **Team Lead** | Shrinjita Paul | [LinkedIn](https://www.linkedin.com/in/shrinjita-paul-8a940a248/) |
-| **Full Stack Developer** | Sahil Varde | [LinkedIn](https://www.linkedin.com/in/sahil-varde-677516268?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) |
-| **Frontend Architect** | Tanmay Pawara | [LinkedIn](https://www.linkedin.com/in/tanmay-pawara-b5219536a/) |
-
-
-</div>
-<div align="center">
-
-**Made with ❤️ by the UniPay Team**
 
 ⭐ **Star this repository if you found it helpful!** ⭐
 
